@@ -1,4 +1,4 @@
-**RPC Packet Structure **
+RPC Packet Structure 
 
 1.Reset
   {"method":"reset","params":{"Immediate":"true"}}
