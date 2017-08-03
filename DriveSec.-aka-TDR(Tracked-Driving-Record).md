@@ -1,1 +1,0 @@
-DriveSec. aka TDR(Tracked Driving Record)
